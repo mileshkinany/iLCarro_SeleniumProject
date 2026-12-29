@@ -13,7 +13,7 @@ This repository contains automated end-to-end and functional UI test scenarios c
 - **Language:** Python
 - **Browser Automation:** Selenium WebDriver
 - **Test Runner:** pytest
-- **Target Application:** ilCarro (`[https://demowebshop.tricentis.com](https://icarro-v1.netlify.app/search?page=0&amp;size=10]`)
+- **Target Application:** ilCarro (`https://demowebshop.tricentis.com](https://icarro-v1.netlify.app/search?page=0&amp;size=10`)
 
 ## Project Structure
 
